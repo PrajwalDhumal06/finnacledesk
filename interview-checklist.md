@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1. 
 2.
 3.
-4.
+4. It will retry after a while
 5.
 6.
-7.
+7. Tokens will be traced
 8.
