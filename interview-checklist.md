@@ -36,10 +36,10 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1. 
-2.
+2. The code in handbook_search.py removes any made-up IDs and make the response more reliable.
 3.
 4. It will retry after a while
 5.
-6.
+6. We use vector embeddings, cosine similarity and the top-k algorithm to retrieve the 5 most relevant rules based on meaning rather than exact keywords.
 7. Tokens will be traced
 8.
