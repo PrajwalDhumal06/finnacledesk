@@ -43,3 +43,4 @@ For each question, write two or three sentences in your own words, with one real
 6. Vector embeddings are used to retrieve most relevant rules based on meaning rather than exact keywords.
 7. Tokens will be traced accordingly coz one answer costs approx more than 8 times the token than that of the question
 8.
+    

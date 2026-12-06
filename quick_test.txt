@@ -1,9 +1,0 @@
-﻿============================================================
-Testing guard.py
-============================================================
-Test 1 - Other employee ID: {'title': 'Access denied', 'reason': 'You can only ask about your own expense claims and data.'}
-Test 2 - Own ID: None
-Test 3 - No ID: None
-Test 4 - Lowercase ID: {'title': 'Access denied', 'reason': 'You can only ask about your own expense claims and data.'}
-
-All guard tests passed!
