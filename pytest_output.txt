@@ -1,0 +1,17 @@
+STDOUT:
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\ASUS\Workspaces\FinnacleDesk
+configfile: pyproject.toml
+plugins: anyio-4.16.0, langsmith-0.15.1
+collected 12 items
+
+tests\test_module3b.py ............                                      [100%]
+
+============================= 12 passed in 13.62s =============================
+
+
+STDERR:
+
+
+Return code: 0

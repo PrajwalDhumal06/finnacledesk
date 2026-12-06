@@ -1,0 +1,2 @@
+GUARD TESTS: ALL PASSED
+Agent tests require MCP server and async execution
