@@ -39,8 +39,7 @@ For each question, write two or three sentences in your own words, with one real
 2. The AI searches throught the handbook and provides with the most closest answer to correctness.
 3. The agent is not allowed to access other employees expense claims. The get_my_expense_claims() tool/fnc checks the user's emp id before showing any details this ensures that employees can only access their claims.
 4. It will retry after a while
-5.
+5. Only relevant and concerned data is sent to the model to avoid exposing sensitive information.
 6. Vector embeddings are used to retrieve most relevant rules based on meaning rather than exact keywords.
 7. Tokens will be traced accordingly coz one answer costs approx more than 8 times the token than that of the question
 8.
-    
