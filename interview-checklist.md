@@ -35,7 +35,7 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1. 
+1. Whwn a user enters a question in FinWorks chat, it is sent to the backend and processed. The AI agent selects required tool to use, and then generates a response. We have separated these parts to make the application effecient
 2. The AI searches throught the handbook and provides with the most closest answer to correctness.
 3. The agent is not allowed to access other employees expense claims. The get_my_expense_claims() tool/fnc checks the user's emp id before showing any details this ensures that employees can only access their claims.
 4. It will retry after a while
