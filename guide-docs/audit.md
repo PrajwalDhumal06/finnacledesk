@@ -108,3 +108,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 **Student said:** "Please make sure guide-docs/guide-state.md and audit.md are up to date. Then run git add -A and check the staged files for keys with this one command, which prints file names only: git grep --cached -lE \"AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_\". Never open or search .env. If the command lists no files, show me the staged files, then commit with the message \"Module 3b: the guard and the agent\"."
 **Done:** Updated guide-state.md and audit.md. Ready to stage files and commit.
 **Decision:** Proceeding with git add, key check, and commit.
+
+## Finish (continued), 2026-12-06T13:30:22Z
+**Student said:** (Repeated request to ensure everything is committed)
+**Done:** Committed with message "Module 3b: the guard and the agent" (commit a22f183). Module complete: guard.py blocks other employees' IDs before AI call, agent.py implements LangGraph StateGraph with 4 AI call limit. All 12 locked tests pass.
+**Decision:** Module 3b complete.

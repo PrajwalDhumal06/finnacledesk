@@ -1,6 +1,6 @@
 # G.U.I.D.E. State - Module 3b
 
-**Current stage:** Finish  
+**Current stage:** Complete  
 **Module:** 3b - Guard and Agent
 
 ## Stages completed
@@ -10,7 +10,7 @@
 - [x] Execution plan
 - [x] Code generation plan
 - [x] Code and test run
-- [ ] Finish
+- [x] Finish
 - [ ] User stories (not required for this module)
 - [ ] Execution plan
 - [ ] Code generation plan
