@@ -42,4 +42,4 @@ For each question, write two or three sentences in your own words, with one real
 5. Only relevant and concerned data is sent to the model to avoid exposing sensitive information.
 6. Vector embeddings are used to retrieve most relevant rules based on meaning rather than exact keywords.
 7. Tokens will be traced accordingly coz one answer costs approx more than 8 times the token than that of the question
-8.
+8. We started with FinnacleDesk starter project and implemented various features. We used Kiro for coding assistance, and implemented six module. This way we refactored  FinnacleDesk and made it better.
