@@ -1,8 +1,8 @@
 # Module 6: Current stage
 
-**Stage:** Finish (ready to commit)
-**Stages done:** Start, Requirements, Execution plan, Code generation plan, Code and test run
+**Stage:** Complete
+**Stages done:** Start, Requirements, Execution plan, Code generation plan, Code and test run, Finish
 
 ---
 
-This file tracks where we are in the G.U.I.D.E. workflow for Module 6.
+Module 6 is complete. Two eval cases added, committed, and documented with comprehensive README.
